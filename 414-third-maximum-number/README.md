@@ -23,6 +23,7 @@ The second distinct maximum is 1.
 The third distinct maximum does not exist, so the maximum (2) is returned instead.
 </pre>
 
+
 <p><strong class="example">Example 3:</strong></p>
 
 <pre>
